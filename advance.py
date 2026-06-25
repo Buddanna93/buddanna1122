@@ -326,18 +326,3 @@
 # f1.close()
 
 
-def is_prime(n):
-    if n>1:
-        for i in range(2,n):
-            if n%1==0:
-                return False
-        else:
-            return True
-    else:
-        return False
-
-start = 50
-end=250
-for i in range(start,end):
-    if is_prime(i):
-        print(i,end=" ")

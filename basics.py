@@ -501,3 +501,75 @@
 #     print("in valid")
 
 
+
+
+
+
+
+
+
+
+
+# 1111
+# class STUDENT:
+#     institute_name="pyspiders"
+#     institute_location="btm"
+#     trainer_name="ishan"
+#     room_no=101
+#     class_timing="12:00 pm - 4:00 PM"
+    
+#     def __init__(self,name,age,gender,place,phno,yop,qualification):
+#         self.name=name
+#         self.age=age
+#         self.gender=gender
+#         self.place=place
+#         self.phno=phno
+#         self.yop=yop
+#         self.qualification=qualification
+
+#     def meth(self):
+#         print(f"name:{self.name}")
+#         print(f"age:{self.age}")
+#         print(f"gender:{self.gender}")
+#         print(f"place:{self.place}")
+#         print(f"phno:{self.phno}")
+#         print(f"yop:{self.yop}") 
+#         print(f"qualification:{self.qualification}")
+
+# s1=STUDENT("budda",22,"male","andhra",9234567889,2025,"b.tech")  
+# print("student_1 details")
+# s1.meth() 
+
+# print()
+
+# s1=STUDENT("don",22,"male","karnataka",8123456790,2026,"degree")
+# print("student_2 details")
+# s1.meth()
+
+
+# class PARENT:
+#      a=10
+
+#      def __init__(self,p):
+#           self.p=p
+        
+#      def meth(self):
+#           print("i am the method 1")
+#           print(f"p:{self.p}")
+
+# class CHILD(PARENT):
+
+#      b=10
+
+#      def __init__(self, p,q):
+#           super().__init__(p)
+#           self.q=q   
+
+#      def meth1(self):
+#           self.meth()
+#           print("i am meth2")
+#           print(f"q:{self.q}")
+# m1=CHILD(100,200)
+# m1.meth1()
+
+

@@ -1,10 +1,11 @@
-try:
-    a=int(input("n: "))
+try :
+    a=int(input("n : "))
     b=int(input("n: "))
     c=a/b
 except:
-    print("error occurs")
+    print("some error occured")
 else:
     print(c)
 finally:
     print("finished")
+

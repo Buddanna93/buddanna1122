@@ -1,5 +1,5 @@
 # # find the missing values ?
-# l1=[2,8,17,28,39,52]
+# l1=[2,5,10,15,18,22,27,30]
 # for i in range(len(l1)-1):
 #     fe=l1[i]+1
 #     le=l1[i+1]
@@ -14,3 +14,11 @@
 #     if num==smaleest:
 #         smallest +=1
 # print(smaleest)
+# _________________________________________________
+# # #finding the smallest num in the list
+# l1=[7,3,5,4]
+# smallest=l1[0]
+# for num in l1:
+#     if num < smallest:
+#         smallest = num
+# print(smallest)

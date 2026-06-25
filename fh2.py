@@ -70,4 +70,15 @@
 # print(fh.tell())#0
 # print(fh.write('i am don'))#8
 
+# fh=open("file1.txt",'w')
+# l1=['doraman\n','spiderman\n','hitman\n']
+# fh.writelines(1)
+# fh.close()
 
+# fh=open('file1.txt','w')
+# l=['doraman\n','batman\n','spiderman\n','hitman\n']
+# fh.writelines(1)
+# fh.close()
+
+# fh=open("file6.txt",'x')
+# print(fh.write("i am budda"))

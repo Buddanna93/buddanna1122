@@ -614,3 +614,21 @@
 # print(s1.get_marks())
 
 
+class Engine:
+    def start(self):
+        print("Engine started")
+
+class Car:
+    def __init__(self, engine):
+        self.engine = engine   # Aggregation
+
+    def drive(self):
+        self.engine.start()
+        print("Car is moving")
+
+# Create Engine separately
+eng = Engine()
+
+# Pass engine to car
+car = Car(eng)
+car.drive()
